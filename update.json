@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
-  "notes": ["Update-Fenster mit Fortschritt und klaren Meldungen", "Installation über den normalen Android-Installer"],
+  "version": "1.8",
+  "notes": ["Akki liest Fragen, Lösungen und Erklärungen vor", "Handy: Emojis und Joker verdecken keine Knöpfe mehr", "Gamemaster zum Aufklappen – solange er offen ist, steht die Zeit", "WLAN-Hilfe in der Lobby und schnelleres Neuverbinden"],
   "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
