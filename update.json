@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
-  "notes": ["Die App sucht beim Start selbst nach neuen Versionen"],
+  "version": "1.6",
+  "notes": ["Akki hat eine neue Showmaster-Stimme", "Trommelwirbel und Applaus zur Siegerehrung", "„Was ist neu?“ lässt sich wieder schließen"],
   "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
