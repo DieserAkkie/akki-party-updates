@@ -1,0 +1,5 @@
+{
+  "version": "1.5",
+  "notes": ["Die App sucht beim Start selbst nach neuen Versionen"],
+  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
+}
