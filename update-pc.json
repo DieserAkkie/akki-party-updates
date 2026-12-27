@@ -1,11 +1,11 @@
 {
- "version": "2.3",
+ "version": "2.4",
  "notes": [
-  "Dan liest jetzt auch die 920 neuen Fragen und ihre Lösungen vor",
-  "Die neuen Themen sind normale Kategorien: im Jeopardy-Board stehen immer alle zur Auswahl",
+  "Lobby repariert: Wer entfernt wurde, kann wieder beitreten",
+  "Zwei Spieler mit demselben Namen werden unterschieden",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 22864241,
- "sha256": "4fe6784aaf2e8e8c1366051fd500bcc42dae452b9d06cf92529a5411a1e8c118",
- "sig": "8g8E6VU65QXvnDegguKQxY4TPBZ5jrDyVrfjMJ9xKPokY8Z6ar0GE59J3A+Utph/xivQoC9Jbviyaoy74F7ICQ=="
+ "size": 22868817,
+ "sha256": "d41ca8d9a67d5d94b6025fa2cd446b77d2cb8e4e9fa198c7af0f5da990f13cd6",
+ "sig": "6YUisP8TnfNgkGyDaiMT64ffl0qHkOiJnyaTYXJJw2vJ6AfXaQSJp0cZoYZkYQkAgzVEd7TGRo4TTWr8gwx0Bw=="
 }
