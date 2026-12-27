@@ -1,11 +1,11 @@
 {
- "version": "2.2",
+ "version": "2.3",
  "notes": [
   "Dan liest jetzt auch die 920 neuen Fragen und ihre Lösungen vor",
-  "Eigene Ansagen für „Eure Themen“ und die Schätzrunde",
+  "Die neuen Themen sind normale Kategorien: im Jeopardy-Board stehen immer alle zur Auswahl",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 22862907,
- "sha256": "c866ae9b89e7271e827b42247d8ee48668bb94c248a178df88c3d763d7b90ad6",
- "sig": "pO0fwCnZDuoEojeQfce/rXQkxlm0WnceIIffxaW3JZKsfMuDb/UVWSzkJ/dQskq8rVncwoh6tFCVRquDlg8oCQ=="
+ "size": 22864241,
+ "sha256": "4fe6784aaf2e8e8c1366051fd500bcc42dae452b9d06cf92529a5411a1e8c118",
+ "sig": "8g8E6VU65QXvnDegguKQxY4TPBZ5jrDyVrfjMJ9xKPokY8Z6ar0GE59J3A+Utph/xivQoC9Jbviyaoy74F7ICQ=="
 }
