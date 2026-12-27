@@ -1,8 +1,9 @@
 {
- "version": "2.2",
+ "version": "2.3",
  "notes": [
-  "Dan liest jetzt auch die 920 neuen Fragen und ihre Lösungen vor",
-  "Eigene Ansagen für „Eure Themen“ und die Schätzrunde"
+  "Neue Lobby: nutzt die ganze Breite, ohne Scrollen",
+  "Die neuen Themen sind normale Kategorien: im Jeopardy-Board stehen immer alle zur Auswahl",
+  "Dan liest jetzt auch die 920 neuen Fragen und ihre Lösungen vor"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
