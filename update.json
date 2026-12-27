@@ -1,10 +1,8 @@
 {
-  "version": "1.9",
-  "notes": [
-    "Handys spielen jetzt auch über das Internet mit, egal in welchem Netz",
-    "Neu in der Lobby: „WLAN“ oder „Internet“ wählen",
-    "Beitritt per QR-Code oder Raumcode",
-    "WLAN geht weiterhin, auch ohne Internet"
-  ],
-  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
+ "version": "2.2",
+ "notes": [
+  "Dan liest jetzt auch die 920 neuen Fragen und ihre Lösungen vor",
+  "Eigene Ansagen für „Eure Themen“ und die Schätzrunde"
+ ],
+ "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
