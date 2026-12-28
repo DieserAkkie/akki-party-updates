@@ -1,9 +1,9 @@
 {
- "version": "2.4",
+ "version": "2.5",
  "notes": [
-  "Lobby repariert: Wer mit × gelöscht wurde, kann wieder beitreten",
-  "Zwei Handys mit demselben Namen: das zweite bekommt eine Nummer",
-  "Kommt der Gamemaster mit einem neuen Handy, fragt das Tablet nach"
+  "Die Show in 3D: neue Bühne, Board aus echten Kacheln, Siegerehrung",
+  "Neuer Look auf den Team-Handys und repariertes Logo",
+  "Schalter in den Einstellungen: 3D-Effekte Voll, Sparsam oder Aus"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
