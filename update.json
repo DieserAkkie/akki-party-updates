@@ -1,8 +1,11 @@
 {
- "version": "2.5.1",
+ "version": "2.6",
  "notes": [
-  "Zahlen, Kategorien und Logo sind jetzt gestochen scharf",
-  "Namen in der Lobby flackern nicht mehr"
+  "Fast 1.000 neue Fragen für alle Kategorien",
+  "Familien-Duell: Eure Punkte zählen mehr, für die Zeit und für den Sieg",
+  "Angriffe gehen jetzt in jedem eigenen Zug",
+  "Die Finalfrage ist jedes Mal eine andere, Punkteraub und Joker-Ansage sind repariert",
+  "Neues Symbol: Hamster am Buzzer"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }

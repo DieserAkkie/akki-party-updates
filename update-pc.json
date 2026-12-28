@@ -1,11 +1,13 @@
 {
- "version": "2.5.1",
+ "version": "2.6",
  "notes": [
-  "Zahlen, Kategorien und Logo sind jetzt gestochen scharf",
-  "Namen in der Lobby flackern nicht mehr",
+  "Alle sehen das Board beim Einstellen und können sich Kategorien wünschen",
+  "Familien-Duell: Wer dran ist, klickt selbst, und eure Punkte zählen mehr",
+  "Fast 1.000 neue Fragen, neue Finalfragen, mehr Angriffe",
+  "Punkteraub und Joker-Ansage sind repariert",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 23480733,
- "sha256": "c0309473b4adbb08ef72b3979a5fffa8cd5000c3ab3a9d4995f3b5955f5b0e0d",
- "sig": "dHgcTRmDF8T3z2r652+OdRw4IHesT+CeYBg1YSpB1mU9AHvBaaxp2D7PMpLpJnOJwjAm+qGPTLUBB/m4UbpsDA=="
+ "size": 23739812,
+ "sha256": "68c2ca494071d5d5e4104f14046fb81fae0dae207157511065f9f44c6761e912",
+ "sig": "6ppfS34YEiNB2KLIMQi4UBT06wnOM/QpXMbpd1+n21DLjsw45RY1azgYiPqs1otbwtojCWnyDF9SdSLP9rVxDQ=="
 }
