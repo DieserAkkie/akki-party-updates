@@ -1,13 +1,12 @@
 {
- "version": "2.6",
+ "version": "2.7",
  "notes": [
-  "Alle sehen das Board beim Einstellen und können sich Kategorien wünschen",
-  "Familien-Duell: Wer dran ist, klickt selbst, und eure Punkte zählen mehr",
-  "Fast 1.000 neue Fragen, neue Finalfragen, mehr Angriffe",
-  "Punkteraub und Joker-Ansage sind repariert",
+  "Neues Startbild mit Hamster, Licht und AKKI-Jingle",
+  "Eigene Musik in der Lobby und auf der Warteseite",
+  "Die leise Musik im Spiel läuft jetzt auch beim Gastgeber",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 23739812,
- "sha256": "68c2ca494071d5d5e4104f14046fb81fae0dae207157511065f9f44c6761e912",
- "sig": "6ppfS34YEiNB2KLIMQi4UBT06wnOM/QpXMbpd1+n21DLjsw45RY1azgYiPqs1otbwtojCWnyDF9SdSLP9rVxDQ=="
+ "size": 24396170,
+ "sha256": "36d6cdae28699b710a1d6686d1b1adb65ae043afdb3cabaf68eda643f34a1933",
+ "sig": "e9bFbXp7wjwxHLvRJWvAd8+I9rPiZBSQ7TUgEwvWzdGS4HLnRNT7c0yqNIpwQqNWrab3PrlrlSS7lwXtYDxQAQ=="
 }

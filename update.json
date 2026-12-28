@@ -1,11 +1,8 @@
 {
- "version": "2.6",
+ "version": "2.7",
  "notes": [
-  "Fast 1.000 neue Fragen für alle Kategorien",
-  "Familien-Duell: Eure Punkte zählen mehr, für die Zeit und für den Sieg",
-  "Angriffe gehen jetzt in jedem eigenen Zug",
-  "Die Finalfrage ist jedes Mal eine andere, Punkteraub und Joker-Ansage sind repariert",
-  "Neues Symbol: Hamster am Buzzer"
+  "Neues Startbild mit Hamster, Licht und AKKI-Jingle, ein Tipp überspringt es",
+  "Eigene Musik in der Lobby, sie blendet beim Spielstart aus"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
