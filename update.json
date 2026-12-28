@@ -1,9 +1,8 @@
 {
- "version": "2.5",
+ "version": "2.5.1",
  "notes": [
-  "Die Show in 3D: neue Bühne, Board aus echten Kacheln, Siegerehrung",
-  "Neuer Look auf den Team-Handys und repariertes Logo",
-  "Schalter in den Einstellungen: 3D-Effekte Voll, Sparsam oder Aus"
+  "Zahlen, Kategorien und Logo sind jetzt gestochen scharf",
+  "Namen in der Lobby flackern nicht mehr"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }

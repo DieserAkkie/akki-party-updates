@@ -1,11 +1,11 @@
 {
- "version": "2.5",
+ "version": "2.5.1",
  "notes": [
-  "Die Show in 3D: neue Bühne, Board aus echten Kacheln, Siegerehrung",
-  "Schalter „✨ 3D“ oben: Voll, Sparsam oder Aus",
+  "Zahlen, Kategorien und Logo sind jetzt gestochen scharf",
+  "Namen in der Lobby flackern nicht mehr",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 23314168,
- "sha256": "5d2a3124a32db5a5e0ca5b302ea36b813285bac761e04bc88844eb24d4f29e03",
- "sig": "JeZZsx3c0N7JvLBX8HTZkJEYLO+3dg0knH5mWQM6WzVG6PZ0yUezxPNKDoV0XQFmOdi91BCgeL/3ridzddtdDg=="
+ "size": 23480733,
+ "sha256": "c0309473b4adbb08ef72b3979a5fffa8cd5000c3ab3a9d4995f3b5955f5b0e0d",
+ "sig": "dHgcTRmDF8T3z2r652+OdRw4IHesT+CeYBg1YSpB1mU9AHvBaaxp2D7PMpLpJnOJwjAm+qGPTLUBB/m4UbpsDA=="
 }
