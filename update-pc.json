@@ -1,12 +1,11 @@
 {
- "version": "3.1",
+ "version": "3.2",
  "notes": [
-  "Streamer-Modus: Der PC zeigt nur das Spiel und ist selbst kein Spieler",
-  "Admin bist du am Handy und spielst trotzdem mit, oder du stellst alles am PC ein",
-  "Handys verbinden sich im selben WLAN direkt mit dem PC, ohne Link",
-  "Danach bitte einmal den festen Link neu einrichten"
+  "Hauptmenü, Lobby und alle Knöpfe sind wieder immer da",
+  "Beim Starten der Show wählen: selbst mitspielen oder nur streamen. Beim Streamen ist der PC kein Spieler",
+  "Neuer Game-Modus rechts neben der Bühne: Punkte, Richtig, Falsch, Pause und Einstellungen"
  ],
- "size": 25070921,
- "sha256": "daca5c7acde74167dcf04b76f788f5ee24981b0d0f612574fd4bc914ea013759",
- "sig": "kaBUQNU26KHqtPaq7AHjrWXPpoqIN+eoSZLNPIrloG9SZkR2PjSDgpnFjceDeB1kYI/85fXUNob3g68z45cWAQ=="
+ "size": 24462572,
+ "sha256": "ca5c195e88f36f4e6c6eaf10aba6fecc10d07c70b1bf5640feda29fa9aaa7587",
+ "sig": "D+tUcSugQrEzJlhSjkedhL97DNXvwDMDxtAMLyEcCYFXeT7+NkHhfBZNGtVCwyhFiyS+AjkyaAA+fW0lB7/tAA=="
 }

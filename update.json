@@ -1,9 +1,9 @@
 {
- "version": "3.1",
+ "version": "3.2",
  "notes": [
-  "Streamer-Modus: Das Tablet zeigt nur das Spiel, zum Beispiel auf dem Fernseher",
-  "Ein Handy wird Admin, stellt alles ein und spielt trotzdem mit",
-  "Auch Hütchenspiel, Fehlersuche und Familien-Duell gehen jetzt ganz am Handy"
+  "Hauptmenü, Lobby und alle Knöpfe sind wieder immer da",
+  "Neuer Schalter „Nur streamen“: Das Tablet zeigt alles, ist aber kein Spieler",
+  "Einstellen geht am Tablet wie immer, auf Wunsch auch mit dem Gamemaster-Handy"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
