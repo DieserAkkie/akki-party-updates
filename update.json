@@ -1,9 +1,8 @@
 {
- "version": "2.9",
+ "version": "2.9.1",
  "notes": [
-  "Handys übernehmen Name und Team nicht mehr ungefragt vom letzten Mal",
-  "Handy: Knopf „Name oder Team ändern“ in der Lobby",
-  "Tablet: Mit ✎ Namen ändern; beim Verschieben wechselt das Handy das Team mit"
+  "Bilderrätsel als Buzzer-Frage zeigen wieder ihr Bild",
+  "Je früher ihr drückt, desto mehr Punkte (3 bis 10)"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
