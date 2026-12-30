@@ -1,9 +1,9 @@
 {
- "version": "2.8",
+ "version": "2.9",
  "notes": [
-  "Beim Streamen füllt das Spiel den Fernseher in voller Breite",
-  "Viele Seiten nutzen die ganze Breite",
-  "Ein- und ausschalten: Einstellungen, „Eigenes Fernsehbild“"
+  "Handys übernehmen Name und Team nicht mehr ungefragt vom letzten Mal",
+  "Handy: Knopf „Name oder Team ändern“ in der Lobby",
+  "Tablet: Mit ✎ Namen ändern; beim Verschieben wechselt das Handy das Team mit"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
