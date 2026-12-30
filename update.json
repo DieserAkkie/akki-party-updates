@@ -1,8 +1,9 @@
 {
- "version": "3.3",
+ "version": "3.4",
  "notes": [
-  "Bei „Nur streamen“ steuerst du alles am Handy: Das erste Handy wird gefragt, ob es Gamemaster sein will",
-  "Das Hauptmenü mit der Bühne gibt es jetzt auch in der Fassung für den PC"
+  "Der QR-Code steht schon im Hauptmenü, darunter seht ihr, wer angemeldet ist",
+  "Bei „Nur streamen“ fragt jedes Handy beim Anmelden, ob du Gamemaster sein willst",
+  "Wer die Rolle später will, fragt an, und der Gamemaster stimmt am Handy zu"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }

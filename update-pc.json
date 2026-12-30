@@ -1,11 +1,11 @@
 {
- "version": "3.3",
+ "version": "3.4",
  "notes": [
-  "Dasselbe Hauptmenü mit der Bühne wie am Tablet",
-  "„Nur streamen“: Der PC ist kein Spieler, alle spielen am Handy",
-  "Der Gamemaster stellt alles am Handy ein und startet dort die Show"
+  "Der QR-Code steht schon im Hauptmenü, darunter seht ihr, wer angemeldet ist",
+  "Bei „Nur streamen“ fragt jedes Handy beim Anmelden, ob du Gamemaster sein willst",
+  "Wer die Rolle später will, fragt an, und der Gamemaster stimmt am Handy zu"
  ],
- "size": 25069769,
- "sha256": "db4214edd6da461b35a2fc2df9f935c0de3522d74a3fab14c4cbee544dee7363",
- "sig": "cB/O67u2mWBmNZ80qiUMPKNLdmVaLqORAKPZBGShz0DZ01O2tPylb4cd4PLbEKLcFQr03jrou4OWFSU1DjuaDQ=="
+ "size": 25075985,
+ "sha256": "601890d248e0cf21d37616948361396b28d6d2e8b2fb8ef9f442bf13a1a0563b",
+ "sig": "kIHDNe9z4CaJ3OxD4AfFYTfzQW12hBXpVxks5xwsP0daSG697Y38eHmkme/w1TuAjwhPGmJl4ynC+4M06aqPBg=="
 }
