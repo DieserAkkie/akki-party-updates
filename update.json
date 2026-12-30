@@ -1,8 +1,9 @@
 {
- "version": "2.7",
+ "version": "2.8",
  "notes": [
-  "Neues Startbild mit Hamster, Licht und AKKI-Jingle, ein Tipp überspringt es",
-  "Eigene Musik in der Lobby, sie blendet beim Spielstart aus"
+  "Beim Streamen füllt das Spiel den Fernseher in voller Breite",
+  "Viele Seiten nutzen die ganze Breite",
+  "Ein- und ausschalten: Einstellungen, „Eigenes Fernsehbild“"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
