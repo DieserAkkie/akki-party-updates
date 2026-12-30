@@ -1,9 +1,9 @@
 {
- "version": "3.0",
+ "version": "3.1",
  "notes": [
-  "Activity: 60 Sekunden, so viele Wörter wie möglich, mit Knöpfen für Erraten, Skip und Verbotenes Wort",
-  "Punkteraub, Halbe Punkte und Fluch bleiben geheim, bis die Frage beantwortet ist",
-  "Neuer Knopf „AKKI Party beenden“ auf der Startseite und in den Einstellungen"
+  "Streamer-Modus: Das Tablet zeigt nur das Spiel, zum Beispiel auf dem Fernseher",
+  "Ein Handy wird Admin, stellt alles ein und spielt trotzdem mit",
+  "Auch Hütchenspiel, Fehlersuche und Familien-Duell gehen jetzt ganz am Handy"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
