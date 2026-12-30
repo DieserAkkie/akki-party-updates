@@ -1,11 +1,11 @@
 {
- "version": "3.4",
+ "version": "3.5",
  "notes": [
-  "Der QR-Code steht schon im Hauptmenü, darunter seht ihr, wer angemeldet ist",
-  "Bei „Nur streamen“ fragt jedes Handy beim Anmelden, ob du Gamemaster sein willst",
-  "Wer die Rolle später will, fragt an, und der Gamemaster stimmt am Handy zu"
+  "Der QR-Code steht immer im Hauptmenü, und das Menü passt ohne Scrollen auf den Bildschirm",
+  "Kein Handy ist mehr von selbst mit dem alten Namen angemeldet",
+  "Jedes Handy wird beim Anmelden gefragt, ob du Gamemaster sein willst, auch ohne „Nur streamen“"
  ],
- "size": 25075985,
- "sha256": "601890d248e0cf21d37616948361396b28d6d2e8b2fb8ef9f442bf13a1a0563b",
- "sig": "kIHDNe9z4CaJ3OxD4AfFYTfzQW12hBXpVxks5xwsP0daSG697Y38eHmkme/w1TuAjwhPGmJl4ynC+4M06aqPBg=="
+ "size": 25077654,
+ "sha256": "d95e4f4ff19f0d9c88e93850e85232860aa27aeeb42ddb5f6102ba48f4cabd5a",
+ "sig": "WSszSV8yFqIrystE44XnF6xcI/wsPtFg3OcnmkaRkpMTOfxRwu0X6c+XaXEbweMJ47cRWG1Njo8SyBMtsRWjDg=="
 }
