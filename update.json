@@ -1,9 +1,8 @@
 {
- "version": "3.2",
+ "version": "3.3",
  "notes": [
-  "Hauptmenü, Lobby und alle Knöpfe sind wieder immer da",
-  "Neuer Schalter „Nur streamen“: Das Tablet zeigt alles, ist aber kein Spieler",
-  "Einstellen geht am Tablet wie immer, auf Wunsch auch mit dem Gamemaster-Handy"
+  "Bei „Nur streamen“ steuerst du alles am Handy: Das erste Handy wird gefragt, ob es Gamemaster sein will",
+  "Das Hauptmenü mit der Bühne gibt es jetzt auch in der Fassung für den PC"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }

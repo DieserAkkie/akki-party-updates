@@ -1,11 +1,11 @@
 {
- "version": "3.2",
+ "version": "3.3",
  "notes": [
-  "Hauptmenü, Lobby und alle Knöpfe sind wieder immer da",
-  "Beim Starten der Show wählen: selbst mitspielen oder nur streamen. Beim Streamen ist der PC kein Spieler",
-  "Neuer Game-Modus rechts neben der Bühne: Punkte, Richtig, Falsch, Pause und Einstellungen"
+  "Dasselbe Hauptmenü mit der Bühne wie am Tablet",
+  "„Nur streamen“: Der PC ist kein Spieler, alle spielen am Handy",
+  "Der Gamemaster stellt alles am Handy ein und startet dort die Show"
  ],
- "size": 24462572,
- "sha256": "ca5c195e88f36f4e6c6eaf10aba6fecc10d07c70b1bf5640feda29fa9aaa7587",
- "sig": "D+tUcSugQrEzJlhSjkedhL97DNXvwDMDxtAMLyEcCYFXeT7+NkHhfBZNGtVCwyhFiyS+AjkyaAA+fW0lB7/tAA=="
+ "size": 25069769,
+ "sha256": "db4214edd6da461b35a2fc2df9f935c0de3522d74a3fab14c4cbee544dee7363",
+ "sig": "cB/O67u2mWBmNZ80qiUMPKNLdmVaLqORAKPZBGShz0DZ01O2tPylb4cd4PLbEKLcFQr03jrou4OWFSU1DjuaDQ=="
 }
