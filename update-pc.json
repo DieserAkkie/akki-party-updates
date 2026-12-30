@@ -1,12 +1,13 @@
 {
- "version": "2.7",
+ "version": "3.0",
  "notes": [
-  "Neues Startbild mit Hamster, Licht und AKKI-Jingle",
-  "Eigene Musik in der Lobby und auf der Warteseite",
-  "Die leise Musik im Spiel läuft jetzt auch beim Gastgeber",
+  "Activity: 60 Sekunden, so viele Wörter wie möglich, mit Knöpfen für Erraten, Skip und Verbotenes Wort",
+  "Punkteraub, Halbe Punkte und Fluch bleiben geheim, bis die Frage beantwortet ist",
+  "Neuer Knopf „AKKI Party beenden“",
+  "Bilderrätsel mit Buzzer zeigen wieder ihr Bild, Lobby repariert",
   "Bitte danach einmal: „Link ändern“ und den festen Link neu einrichten"
  ],
- "size": 24396170,
- "sha256": "36d6cdae28699b710a1d6686d1b1adb65ae043afdb3cabaf68eda643f34a1933",
- "sig": "e9bFbXp7wjwxHLvRJWvAd8+I9rPiZBSQ7TUgEwvWzdGS4HLnRNT7c0yqNIpwQqNWrab3PrlrlSS7lwXtYDxQAQ=="
+ "size": 24429002,
+ "sha256": "1ddf3ae59bb8f306714e318013c0f4e834aced34ecc6ad5034b47ed655c7f2ca",
+ "sig": "QEllngWHec1cuPdmC20VKR/QzMRK5IRfCsgSQdg2KtBopAVM7qLaKDQdO08VFO0L1EZeFRsT7o9nk4511rnjDA=="
 }

@@ -1,8 +1,9 @@
 {
- "version": "2.9.1",
+ "version": "3.0",
  "notes": [
-  "Bilderrätsel als Buzzer-Frage zeigen wieder ihr Bild",
-  "Je früher ihr drückt, desto mehr Punkte (3 bis 10)"
+  "Activity: 60 Sekunden, so viele Wörter wie möglich, mit Knöpfen für Erraten, Skip und Verbotenes Wort",
+  "Punkteraub, Halbe Punkte und Fluch bleiben geheim, bis die Frage beantwortet ist",
+  "Neuer Knopf „AKKI Party beenden“ auf der Startseite und in den Einstellungen"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
