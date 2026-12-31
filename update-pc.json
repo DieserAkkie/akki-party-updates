@@ -1,11 +1,11 @@
 {
- "version": "3.6",
+ "version": "3.7",
  "notes": [
-  "Schönere Lobby: kleine Karten für Teams und QR-Code, die Bühne bleibt sichtbar",
-  "Administrator mit Reitern, ohne Scrollen",
-  "Einstellungen im selben Stil"
+  "Teams ziehen: Einen Namen anfassen und in ein anderes Team ziehen, auch am Gamemaster-Handy (dort kurz gedrückt halten)",
+  "Strafen und Trink-Strafen sind zwei getrennte Schalter: nur das eine, nur das andere, beides oder nichts",
+  "Der Hinweis bei einem alten Internet-Link nennt jetzt den richtigen Weg"
  ],
- "size": 25101533,
- "sha256": "c2400a4357c8e06cb820e519ac815b9be15ee772baa87e5a657eac7f62ff34cb",
- "sig": "09DeofBxVJglS0Mluthvel9wCguyQhTa1EaTXHk3FVtH0eeh+OE0MGlvNuKyPHNBl1VUJoP04c4mWVph6/FHDA=="
+ "size": 25110557,
+ "sha256": "75405bbef2eed62a777b5a0bdbff09f398e116b83f44dac8ecf18945d14e5d5c",
+ "sig": "a0w+yBCccV3bSyDPrxWTYDznfjmPNnHouhLRlMwXVQpGtAMMifbO4+MzUqNKr/ZTyISYv/b7Rt2siqzfRMPpBg=="
 }

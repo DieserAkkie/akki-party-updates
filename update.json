@@ -1,9 +1,8 @@
 {
- "version": "3.6",
+ "version": "3.7",
  "notes": [
-  "Schönere Lobby: kleine Karten für Teams und QR-Code, die Bühne bleibt sichtbar",
-  "Administrator mit Reitern, ohne Scrollen",
-  "Einstellungen im selben Stil"
+  "Teams ziehen: Einen Namen anfassen und in ein anderes Team ziehen, auch am Gamemaster-Handy (dort kurz gedrückt halten)",
+  "Strafen und Trink-Strafen sind zwei getrennte Schalter: nur das eine, nur das andere, beides oder nichts"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }
