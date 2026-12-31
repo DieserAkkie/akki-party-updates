@@ -1,8 +1,9 @@
 {
- "version": "3.5",
+ "version": "3.6",
  "notes": [
-  "Kein Handy ist mehr von selbst mit dem alten Namen angemeldet",
-  "Jedes Handy wird beim Anmelden gefragt, ob du Gamemaster sein willst, auch ohne „Nur streamen“"
+  "Schönere Lobby: kleine Karten für Teams und QR-Code, die Bühne bleibt sichtbar",
+  "Administrator mit Reitern, ohne Scrollen",
+  "Einstellungen im selben Stil"
  ],
  "apk": "https://raw.githubusercontent.com/DieserAkkie/akki-party-updates/main/akki-party.apk"
 }

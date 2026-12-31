@@ -1,11 +1,11 @@
 {
- "version": "3.5",
+ "version": "3.6",
  "notes": [
-  "Der QR-Code steht immer im Hauptmenü, und das Menü passt ohne Scrollen auf den Bildschirm",
-  "Kein Handy ist mehr von selbst mit dem alten Namen angemeldet",
-  "Jedes Handy wird beim Anmelden gefragt, ob du Gamemaster sein willst, auch ohne „Nur streamen“"
+  "Schönere Lobby: kleine Karten für Teams und QR-Code, die Bühne bleibt sichtbar",
+  "Administrator mit Reitern, ohne Scrollen",
+  "Einstellungen im selben Stil"
  ],
- "size": 25077654,
- "sha256": "d95e4f4ff19f0d9c88e93850e85232860aa27aeeb42ddb5f6102ba48f4cabd5a",
- "sig": "WSszSV8yFqIrystE44XnF6xcI/wsPtFg3OcnmkaRkpMTOfxRwu0X6c+XaXEbweMJ47cRWG1Njo8SyBMtsRWjDg=="
+ "size": 25101533,
+ "sha256": "c2400a4357c8e06cb820e519ac815b9be15ee772baa87e5a657eac7f62ff34cb",
+ "sig": "09DeofBxVJglS0Mluthvel9wCguyQhTa1EaTXHk3FVtH0eeh+OE0MGlvNuKyPHNBl1VUJoP04c4mWVph6/FHDA=="
 }
